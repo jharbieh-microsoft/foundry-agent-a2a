@@ -1,0 +1,6 @@
+.env
+.vscode/
+.venv/
+.dockerignore
+.vscode/
+__pycache__/
